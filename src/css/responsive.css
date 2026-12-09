@@ -1,0 +1,13 @@
+/* Mobile: una sola columna a la vez */
+@media (max-width: 767px) {
+  .layout { grid-template-columns: 1fr; box-shadow: none; }
+  .layout--open .sidebar { display: none; }
+  .layout:not(.layout--open) .conversation { display: none; }
+  .back { display: inline-block; }
+  .bubble { max-width: 85%; }
+}
+@media (max-width: 360px) {
+  .topbar__user { display: none; }
+  .btn--light { padding: .3rem .45rem; }
+}
+@media (min-width: 1600px) { body { font-size: 1.1rem; } }

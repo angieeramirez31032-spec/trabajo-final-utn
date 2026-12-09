@@ -1,0 +1,4 @@
+.layout { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; height: 100%; max-width: 1600px; margin: 0 auto; background: var(--bg); box-shadow: 0 0 20px rgba(0,0,0,.15); }
+.sidebar, .conversation { display: flex; flex-direction: column; min-height: 0; min-width: 0; }
+.sidebar { border-right: 1px solid var(--border); }
+

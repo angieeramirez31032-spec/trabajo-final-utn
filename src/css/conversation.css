@@ -1,0 +1,9 @@
+.conversation { background: var(--bg-chat); }
+.conversation--empty { align-items: center; justify-content: center; text-align: center; padding: 1rem; color: var(--muted); }
+.messages { list-style: none; margin: 0; padding: 1rem; flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: .4rem; }
+.bubble { max-width: min(75%, 34rem); padding: .45rem .7rem; border-radius: 10px; display: flex; flex-direction: column; gap: .1rem; overflow-wrap: anywhere; box-shadow: 0 1px 1px rgba(0,0,0,.15); }
+.bubble time { align-self: flex-end; font-size: .7rem; color: var(--muted); }
+.bubble--me { align-self: flex-end; background: var(--mine); }
+.bubble--them { align-self: flex-start; background: var(--theirs); }
+.message-form { display: flex; gap: .5rem; padding: .6rem; background: #f0f2f3; border-top: 1px solid var(--border); }
+

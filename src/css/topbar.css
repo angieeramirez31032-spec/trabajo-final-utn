@@ -1,0 +1,5 @@
+.topbar { display: flex; align-items: center; gap: .6rem; padding: .7rem .8rem; background: var(--green-dark); color: #fff; }
+.topbar h1, .topbar h2 { margin: 0; font-size: 1.15rem; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.topbar__user { font-size: .85rem; max-width: 7rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.back { display: none; color: #fff; font-size: 1.5rem; text-decoration: none; padding: 0 .3rem; }
+

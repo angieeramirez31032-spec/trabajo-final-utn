@@ -1,0 +1,7 @@
+.center-page { min-height: 100%; display: grid; place-items: center; padding: 1rem; background: var(--green-dark); }
+.card { background: #fff; width: 100%; max-width: 26rem; padding: 1.5rem; border-radius: 12px; display: flex; flex-direction: column; gap: .4rem; }
+.card h1 { margin: 0; }
+.card label { font-weight: 600; margin-top: .6rem; }
+.error { color: #8c1d18; font-weight: 600; margin: .2rem 0 0; }
+.link { text-align: center; margin-top: .8rem; color: #0b4f9c; }
+
